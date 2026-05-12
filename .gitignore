@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Local environment files
+.env
+.env.*
+
+# Downloaded and generated image data
+input_images/*
+output_images/*
+!input_images/.gitkeep
+!output_images/.gitkeep
+
+# Downloader metadata generated from local runs
+input_images/download_metadata.jsonl
